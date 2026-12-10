@@ -1,0 +1,27 @@
+{
+    "customer_query": "Someone transferred ₹10,000 from my account without my permission. Please help me.",
+    "intent": "fraud/unauthorized",
+    "sentiment": "urgent",
+    "fraud_analysis": {
+        "predicted_fraud": 1,
+        "fraud_probability": 0.5869,
+        "risk_level": "MEDIUM"
+    },
+    "retrieved_policies": [
+        {
+            "source": "fraud_handling_policy.txt",
+            "text": "6. MANDATORY ACTIONS FOR HIGH-RISK CASES\n6.1 Block all payment instruments immediately.\n6.2 Reset net banking and mobile banking credentials.\n6.3 Notify fraud risk team within 1 hour.\n6.4 File SAR (Suspicious Activity Report) with FIU-IND if amount > ₹5L.\n6.5 Preserve all logs and transaction records for 7 years.\n6.6 Initiate chargeback with acquiring bank within 24 hours for card fraud.",
+            "similarity_score": 0.4842339754104614
+        },
+        {
+            "source": "fraud_handling_policy.txt",
+            "text": "LOW RISK — Standard agent handling:\n  - Transaction amount < ₹10,000\n  - Suspected duplicate charge\n  - Subscription dispute",
+            "similarity_score": 0.44688981771469116
+        },
+        {
+            "source": "fraud_handling_policy.txt",
+            "text": "9. REGULATORY COMPLIANCE\n9.1 RBI Master Direction on Limiting Liability of Customers (2017) applies.\n9.2 All fraud cases > ₹1 crore to be reported to RBI within 24 hours.\n9.3 Quarterly fraud MIS to be submitted to Board Risk Committee.",
+            "similarity_score": 0.41433945298194885
+        }
+    ]
+}

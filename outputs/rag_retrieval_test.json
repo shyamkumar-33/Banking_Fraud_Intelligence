@@ -1,0 +1,23 @@
+{
+    "query": "I noticed an unauthorized transaction in my bank account. What should I do?",
+    "results": [
+        {
+            "source": "fraud_handling_policy.txt",
+            "chunk_id": 1,
+            "similarity_score": 0.5054033994674683,
+            "text": "2. DEFINITIONS\n2.1 Unauthorized Transaction: Any debit from a customer account not initiated or authorized by the account holder.\n2.2 Card-Present Fraud: Fraudulent transaction using physical card at POS or ATM.\n2.3 Card-Not-Present (CNP) Fraud: Online or MOTO transactions without physical card.\n2.4 Account Takeover: Unauthorized access to customer banking credentials."
+        },
+        {
+            "source": "fraud_handling_policy.txt",
+            "chunk_id": 2,
+            "similarity_score": 0.4942830204963684,
+            "text": "3. CUSTOMER REPORTING PROCESS\n3.1 Customers must report unauthorized transactions within 72 hours via:\n   - Toll-free helpline: 1800-XXX-XXXX (24x7)\n   - Mobile banking application → Report Fraud\n   - Nearest branch\n   - Written complaint to nodal officer\n3.2 Zero Liability applies if customer reports within 3 working days of unauthorized transaction.\n3.3 For delay of 4-7 days: Customer liability limited to ₹10,000."
+        },
+        {
+            "source": "fraud_handling_policy.txt",
+            "chunk_id": 7,
+            "similarity_score": 0.45411986112594604,
+            "text": "6. MANDATORY ACTIONS FOR HIGH-RISK CASES\n6.1 Block all payment instruments immediately.\n6.2 Reset net banking and mobile banking credentials.\n6.3 Notify fraud risk team within 1 hour.\n6.4 File SAR (Suspicious Activity Report) with FIU-IND if amount > ₹5L.\n6.5 Preserve all logs and transaction records for 7 years.\n6.6 Initiate chargeback with acquiring bank within 24 hours for card fraud."
+        }
+    ]
+}
